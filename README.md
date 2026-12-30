@@ -69,3 +69,58 @@ Email notification delivery requires further configuration due to tenant-level e
 ## Disclaimer
 
 This project was conducted in a controlled home lab environment for educational and cybersecurity learning purposes.
+
+---
+
+ ## Project Screenshots
+
+<details>
+<summary><b>1. LimaCharlie Dashboard & Tines Workflow</b></summary>
+
+![LimaCharlie Dashboard](screenshots/01-limacharlie-dashboard.png)
+
+![Tines Workflow](screenshots/02-tines-workflow.png)
+
+![Workflow Architecture](screenshots/Workflow.jpg)
+
+</details>
+
+<details>
+<summary><b>2. LaZagne Detection & Webhook Events</b></summary>
+
+![LaZagne Detection Details](screenshots/03-lazagne-detection-details.png)
+
+![Webhook Receiving Events](screenshots/04-webhook-receiving-events.png)
+
+</details>
+
+<details>
+<summary><b>3. Slack Alert & Email Notification</b></summary>
+
+![Slack Alert](screenshots/05-slack-alert.png)
+
+![Email Notification](screenshots/10-email-notification.png)
+
+</details>
+
+<details>
+<summary><b>4. Detection Rules & Automated Response</b></summary>
+
+![Detection and Response Rule](screenshots/06-detection-and-respond-rule.png)
+
+![Automated Response](screenshots/07-automated-response.png)
+
+</details>
+
+<details>
+<summary><b>5. Sensor Isolation & Network Restoration</b></summary>
+
+![Isolation Confirmation](screenshots/08-isolation-confirmation%20.png)
+
+![Sensor Isolation](screenshots/09-sensor-isolation.png)
+
+![Network Restoration](screenshots/11-network-restoration.png)
+
+![Isolation Status 200](screenshots/12-isolation-status-200.png)
+
+</details>
